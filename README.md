@@ -345,5 +345,6 @@ In order to produce a uniquely identifiable distribution:
 Feedstock Maintainers
 =====================
 
+* [@parcollet](https://github.com/parcollet/)
 * [@wentzell](https://github.com/wentzell/)
 
